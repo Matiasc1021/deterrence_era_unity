@@ -26,7 +26,7 @@ distinctive systems are being ported back in as plain-C# sim systems:
 
 Definition of done: the sim compiles and runs under Mono (below), the full
 project compiles against the real Unity assemblies, it has been run in Unity,
-and it is pushed to `Matiasc1021/statecraft`. Say plainly if a step was skipped.
+and it is pushed to `Matiasc1021/deterrence-era` (renamed from `statecraft`; old URLs redirect). Say plainly if a step was skipped.
 
 ## Hard rules
 
