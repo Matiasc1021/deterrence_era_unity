@@ -147,7 +147,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 34001edb34732584f8bf2533e9f7dc0f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Statecraft.Core.MatchBootstrap
+  m_EditorClassIdentifier: Assembly-CSharp::Deterrence.Core.MatchBootstrap
   skipMenu: 0
   devPlayerCivId: meridian
   devDifficulty: 1
