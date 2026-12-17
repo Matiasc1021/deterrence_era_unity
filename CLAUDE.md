@@ -57,3 +57,9 @@ opens. It has already caught real mistakes; it is worth maintaining.
 
 Playable economic sandbox. No combat, no win condition, no art. See
 `docs/ROADMAP.md` — do not start M3 (combat) before M1 (legibility) is done.
+
+## Studio agents
+
+The team of agents (producer, designers, engineers, artists, audio/narrative,
+QA) lives in `.claude/agents/`. `docs/STUDIO.md` says who owns what and how work
+moves between them; `/studio <goal>` runs the whole pipeline.
