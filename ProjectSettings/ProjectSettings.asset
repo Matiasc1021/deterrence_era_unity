@@ -12,7 +12,7 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
+  companyName: Matiasc1021
   productName: Deterrence Era
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
@@ -164,9 +164,9 @@ PlayerSettings:
   androidMaxAspectRatio: 2.4
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.UnityTechnologies.com.unity.template.urpblank
-    Standalone: com.Unity-Technologies.com.unity.template.urp-blank
-    iPhone: com.Unity-Technologies.com.unity.template.urp-blank
+    Android: com.matiasc1021.deterrenceera
+    Standalone: com.matiasc1021.deterrenceera
+    iPhone: com.matiasc1021.deterrenceera
   buildNumber:
     Standalone: 0
     VisionOS: 0
@@ -844,14 +844,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Statecraft
+  metroPackageName: DeterrenceEra
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: Statecraft
+  metroApplicationDescription: Deterrence Era
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -926,7 +926,7 @@ PlayerSettings:
   cloudProjectId: 6ef8dcec-3650-471f-b6a1-ba5a710d440c
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Shadow Moses
+  projectName: Deterrence Era
   organizationId: matiasc1021_unity
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
