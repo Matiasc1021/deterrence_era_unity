@@ -374,17 +374,16 @@ namespace Deterrence.UI
             if (b.kind == BuildingKind.Exchange)
             {
                 info = "Prices in Exotic per unit (fair value in brackets):";
-                foreach (var r in Content.Traded)
+                foreach (var res in Content.Traded)
                 {
-                    float dev = MarketSystem.Deviation(_w, r);
+                    float dev = MarketSystem.Deviation(_w, res);
                     string col = dev > 0.15f ? "#ff8060" : dev < -0.15f ? "#60d0ff" : "#d8d8d8";
-                    info += "   <color=" + col + ">" + Content.ResShort[(int)r] + " " + MarketSystem.Price(_w, r).ToString("0.00") + " (" + Rules.MarketBasePrice[(int)r].ToString("0.0") + ")</color>";
+                    info += "   <color=" + col + ">" + Content.ResShort[(int)res] + " " + MarketSystem.Price(_w, res).ToString("0.00") + " (" + Rules.MarketBasePrice[(int)res].ToString("0.0") + ")</color>";
                 }
                 if (b.owner == _w.humanId) info += "\nNet Exotic from trading this match: " + (_w.Human.exoticFromMarket >= 0f ? "+" : "") + Fmt.Int(_w.Human.exoticFromMarket);
             }
             if (b.kind == BuildingKind.Directorate && b.owner == _w.humanId)
             {
-                var me = _w.Human;
                 info = "Security " + Fmt.Int(EspionageSystem.Security(_w, me)) + (me.sweepUntil > _w.Time ? " (sweep active)" : "") + "   Agents:";
                 if (me.agents.Count == 0) info += " none";
                 foreach (var ag in me.agents)
